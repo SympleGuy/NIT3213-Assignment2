@@ -49,7 +49,6 @@ class MainActivity : AppCompatActivity() {
                 // Extract the keypass
                 val keypass = response.keypass
 
-                // TODO: Navigate to DashboardActivity and pass the 'keypass'
                 // Navigate to DashboardActivity and pass the 'keypass'
 
                 val intent = android.content.Intent(this@MainActivity, com.example.assignment2.ui.dashboard.DashboardActivity::class.java)

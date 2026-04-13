@@ -37,7 +37,6 @@ class DashboardActivity : AppCompatActivity(){
 
         // Setup RecyclerView and Adapter
         adapter = DashboardAdapter(emptyList()) { selectedEntity ->
-            // TODO: Implement click event to navigate to Details Screen later
             // Create an Intent to navigate to DetailsActivity and pass all necessary data
             val intent = android.content.Intent(this@DashboardActivity, com.example.assignment2.ui.details.DetailsActivity::class.java).apply {
                 putExtra("EXTRA_EVENT", selectedEntity.event)
